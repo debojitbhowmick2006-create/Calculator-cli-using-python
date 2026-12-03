@@ -13,7 +13,7 @@ def div(n1,n2):
 def calculator():
     while True:
         print(" 1. Add\n 2. Substract\n 3. Multiply\n 4. Divide\n 5. Exit")
-        choice = input("Enter Operation number: ")
+        choice = input("Enter your choice: ")
         if choice=='5':
             print("Turning off")
             break
@@ -34,7 +34,7 @@ def calculator():
             else:
                 print(f"{n1}/{n2} = {div(n1,n2)}")
         else:
-            print("Invalid input")
+            print("Invalid choice")
             continue
 
 calculator()        
